@@ -10,7 +10,7 @@ It good fits for embedded systems and robotics.
 Add this to your Cargo.toml:
 ```toml
 [dependencies]
-sfp = { git = "https://github.com/Guddiny/sfp-rs", tag = "0.1.0" }
+sfp = { git = "https://github.com/Guddiny/sfp-rs", tag = "0.1.2" }
 ```
 
 # Frame structure
