@@ -12,6 +12,17 @@ Add this to your Cargo.toml:
 [dependencies]
 sfp = { git = "https://github.com/Guddiny/sfp-rs", tag = "0.1.0" }
 ```
+
+# Frame structure
+The minimum frame consists of `3 bytes (Command + 0 byte payload + 2 bytes of CRC16)` wrapped in COBS format.
+```
+COBS ( CMD | PAYLOAD | CRC_H | CRC_L ) 0x00
+```
+Notes: 
+- Frames that are shorter - will be automatically discarded without any additional messages or errors.
+- Frames with invalid CRC - will be discarded with corresponding error
+- Frame that are bigger than buffer (512 bytes by default) - will be discarded wit corresponding error
+
 # Usage
 
 ### Encode

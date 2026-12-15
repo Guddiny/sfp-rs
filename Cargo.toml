@@ -1,6 +1,7 @@
 [package]
 name = "sfp"
 version = "0.1.0"
+description = "A no-std/no-alloc implementation of the SFP communication protocol."
 authors = ["Alaiaksandr Liakhavets <alexanderliakhovets@gmail.com>"]
 edition = "2024"
 license = "MIT"
